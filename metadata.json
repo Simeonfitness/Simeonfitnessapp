@@ -1,0 +1,6 @@
+{
+  "name": "Simeon Fitness",
+  "description": "Premier Nigerian fitness companion & customized Simeon Fitness clothing brand featuring over 60 outfit styles modeled across gym postures, Nike and Jordan footwear, AI gym machine detection, smart eyewear audio, and Paystack OPay direct checkout.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
